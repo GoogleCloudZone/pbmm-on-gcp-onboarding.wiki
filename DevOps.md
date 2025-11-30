@@ -270,8 +270,7 @@ To https://dev.azure.com/obrienlabsxyz/pbmm-on-gcp-onboarding/_git/pbmm-on-gcp-o
 <img width="1463" alt="Screenshot 2024-04-29 at 12 04 05" src="https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/assets/24765473/446984cd-3b24-478c-878f-90bc3c9505e7">
 
 ### 20251130 ADO to Github repository sync
-```
-#### ADO upstream sync to Github
+
 https://learn.microsoft.com/en-us/azure/devops/repos/git/pushing?view=azure-devops&tabs=visual-studio-2022
 ```
 michaelobrien@mbp8 olxyz % git clone git@ssh.dev.azure.com:v3/obrienlabsxyz/tef-gcp-pbmm-lz/gcp-bootstrap
